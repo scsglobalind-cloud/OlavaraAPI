@@ -1,0 +1,6 @@
+@OlavaraAPI_HostAddress = http://localhost:5136
+
+GET {{OlavaraAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

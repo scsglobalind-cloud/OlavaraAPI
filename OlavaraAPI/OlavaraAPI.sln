@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "OlavaraAPI", "OlavaraAPI.csproj", "{EA5F774C-DC97-460F-8C2E-C26567452F3C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "OlavaraAPI.Domain", "..\OlavaraAPI.Domain\OlavaraAPI.Domain.csproj", "{03FD2749-5FBD-4C7E-B796-1303DF8F18EF}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "OlavaraAPI.Application", "..\OlavaraAPI.Application\OlavaraAPI.Application.csproj", "{32AB2003-0D37-46CD-A44F-286C4CDF3107}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "OlavaraAPI.Infrastructure", "..\OlavaraAPI.Infrastructure\OlavaraAPI.Infrastructure.csproj", "{1744790D-A6E0-4891-B703-9CC36B07F894}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "OlavaraAPI.Shared", "..\OlavaraAPI.Shared\OlavaraAPI.Shared.csproj", "{ACEE4B4A-81BF-4D67-8124-6243D6B62F86}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EA5F774C-DC97-460F-8C2E-C26567452F3C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA5F774C-DC97-460F-8C2E-C26567452F3C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA5F774C-DC97-460F-8C2E-C26567452F3C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA5F774C-DC97-460F-8C2E-C26567452F3C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{03FD2749-5FBD-4C7E-B796-1303DF8F18EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03FD2749-5FBD-4C7E-B796-1303DF8F18EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03FD2749-5FBD-4C7E-B796-1303DF8F18EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03FD2749-5FBD-4C7E-B796-1303DF8F18EF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{32AB2003-0D37-46CD-A44F-286C4CDF3107}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32AB2003-0D37-46CD-A44F-286C4CDF3107}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32AB2003-0D37-46CD-A44F-286C4CDF3107}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32AB2003-0D37-46CD-A44F-286C4CDF3107}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1744790D-A6E0-4891-B703-9CC36B07F894}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1744790D-A6E0-4891-B703-9CC36B07F894}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1744790D-A6E0-4891-B703-9CC36B07F894}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1744790D-A6E0-4891-B703-9CC36B07F894}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ACEE4B4A-81BF-4D67-8124-6243D6B62F86}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ACEE4B4A-81BF-4D67-8124-6243D6B62F86}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ACEE4B4A-81BF-4D67-8124-6243D6B62F86}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ACEE4B4A-81BF-4D67-8124-6243D6B62F86}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {75AF8A9B-662F-47C1-B43E-64109466E547}
+	EndGlobalSection
+EndGlobal
